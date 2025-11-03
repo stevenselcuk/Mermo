@@ -1,17 +1,14 @@
-//
-//  MermoApp.swift
-//  Mermo
-//
-//  Created by Steven J. Selcuk on 3.11.2025.
-//
 
 import SwiftUI
 
 @main
-struct MermoApp: App {
+struct MermaidEditorApp: App {
     var body: some Scene {
         WindowGroup {
             ContentView()
+                .frame(minWidth: 800, minHeight: 600)
         }
+        .windowStyle(TitleBarWindowStyle())
+        .windowToolbarStyle(UnifiedWindowToolbarStyle())
     }
 }
